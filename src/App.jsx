@@ -1,13 +1,20 @@
+import Header from './componets/Header'
 import Footer from './componets/Footer'
+import BemVindo from './componets/BemVindo'
 import './App.css'
 
 function App() {
-return (
-<div>
-<h1>My Daily Habits</h1>
-<p>Gerencie seus hábitos diários de forma simples e visual.</p>
-<Footer />
-</div>
-)
+    return (
+        <div>
+            <Header
+                titulo="My Daily Habits"
+                descricao="Construindo uma rotina melhor, um habito por vez."
+            />
+            <BemVindo nomeUsuario="Italo" totalhabitos={3} />
+            <Footer />
+        </div>
+    )
 }
+
+
 export default App
